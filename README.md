@@ -4,4 +4,4 @@
 
 Ready-to-install Android APKs of the Gorodki game. The game checks this page for updates.
 
-➡️ Остання версія / Latest: [Gorodki-1.14.apk](https://raw.githubusercontent.com/gribchenko/gorodki-releases/main/Gorodki-1.14.apk)
+➡️ Остання версія / Latest: [Gorodki-1.15.apk](https://raw.githubusercontent.com/gribchenko/gorodki-releases/main/Gorodki-1.15.apk)
